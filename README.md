@@ -85,6 +85,7 @@ Le logiciel s'enrichit régulièrement, et une nouvelle génération de Node est
 
 | Chemin | Contenu |
 |---|---|
+| [`docs/MESURE.md`](docs/MESURE.md) | Comment la tension du sol est mesurée et calculée, et comment recalculer les données |
 | [`docs/brochure/`](docs/brochure/) | Brochure de présentation (PDF) |
 | [`docs/img/`](docs/img/) | Logo et photos des boîtiers |
 | [`firmware/`](firmware/) | Firmwares de la première génération (v0.1.0 : Node LoRa → passerelle MQTT). Les firmwares Node, Radio et Display actuels y seront ajoutés. |
@@ -182,6 +183,7 @@ The software is improved regularly, and a new generation of Node is under develo
 
 | Path | Contents |
 |---|---|
+| [`docs/MESURE.md`](docs/MESURE.md) | How soil water tension is measured and calculated, and how to recompute the data (French) |
 | [`docs/brochure/`](docs/brochure/) | Presentation brochure (PDF, French) |
 | [`docs/img/`](docs/img/) | Logo and photos of the units |
 | [`firmware/`](firmware/) | First-generation firmware (v0.1.0: LoRa Node → MQTT gateway). Current Node, Radio and Display firmware will be added here. |
